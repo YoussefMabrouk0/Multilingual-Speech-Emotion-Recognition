@@ -1,0 +1,10 @@
+{
+  "anger": 0,
+  "happiness": 1,
+  "sadness": 2,
+  "fear": 3,
+  "disgust": 4,
+  "neutral": 5,
+  "surprise": 6,
+  "stress": 7
+}
