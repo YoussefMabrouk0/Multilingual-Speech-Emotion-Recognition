@@ -1,7 +1,5 @@
 # Multilingual Speech Emotion Recognition
 
-NLP course project • January 7, 2027
-
 How well do speech emotion classifiers generalize to new speakers across English, Egyptian Arabic, Italian and Egyptian Arabic–English code-switching?
 
 ## Implementation plan
