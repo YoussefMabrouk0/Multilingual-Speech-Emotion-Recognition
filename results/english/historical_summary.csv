@@ -1,0 +1,7 @@
+experiment,training_data,test_data,model,seed,output_classes,test_n,correct,test_accuracy
+1,english,english,rnn,0,7,208,86,0.41346153846153844
+1,english,english,lstm,0,7,208,84,0.40384615384615385
+1,english,english,gru,0,7,208,103,0.4951923076923077
+1,english,english,hmm,0,7,208,87,0.4182692307692308
+1,english,english,transformer,0,7,208,95,0.4567307692307692
+1,english,english,ensemble,0,7,208,107,0.5144230769230769

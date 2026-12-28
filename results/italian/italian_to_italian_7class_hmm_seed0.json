@@ -1,0 +1,115 @@
+{
+  "model": "hmm",
+  "training_data": "italian",
+  "test_data": "italian",
+  "language": "italian",
+  "classes": 7,
+  "seed": 0,
+  "accuracy": 0.2924,
+  "macro_f1": 0.2885,
+  "inference_ms": 4.86,
+  "class_names": [
+    "anger",
+    "happiness",
+    "sadness",
+    "fear",
+    "disgust",
+    "neutral",
+    "surprise"
+  ],
+  "recall": {
+    "anger": 0.5026455026455027,
+    "happiness": 0.25,
+    "sadness": 0.3111111111111111,
+    "fear": 0.18719211822660098,
+    "disgust": 0.20833333333333334,
+    "neutral": 0.3567567567567568,
+    "surprise": 0.25252525252525254
+  },
+  "confusion_matrix": [
+    [
+      95,
+      21,
+      14,
+      12,
+      13,
+      18,
+      16
+    ],
+    [
+      51,
+      45,
+      20,
+      17,
+      9,
+      18,
+      20
+    ],
+    [
+      24,
+      7,
+      56,
+      23,
+      17,
+      49,
+      4
+    ],
+    [
+      44,
+      30,
+      39,
+      38,
+      5,
+      24,
+      23
+    ],
+    [
+      52,
+      6,
+      59,
+      10,
+      45,
+      42,
+      2
+    ],
+    [
+      29,
+      3,
+      63,
+      9,
+      12,
+      66,
+      3
+    ],
+    [
+      52,
+      22,
+      19,
+      20,
+      15,
+      20,
+      50
+    ]
+  ],
+  "test_clips": 1351,
+  "test_speakers": 65,
+  "parameters": 2681,
+  "history": [
+    {
+      "states": 2,
+      "val_macro_f1": 0.3141087512377549
+    },
+    {
+      "states": 4,
+      "val_macro_f1": 0.32287519095183165
+    },
+    {
+      "states": 6,
+      "val_macro_f1": 0.3191674116519066
+    },
+    {
+      "states": 8,
+      "val_macro_f1": 0.32401067592649496
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "model": "ensemble",
+  "training_data": "english",
+  "test_data": "moroccan",
+  "language": "arabic",
+  "classes": 7,
+  "seed": 0,
+  "accuracy": 0.2982,
+  "macro_f1": 0.1939,
+  "inference_ms": 197.97,
+  "method": "majority vote",
+  "validation_macro_f1": {
+    "average": 0.4498497481313538,
+    "vote": 0.45518293882954997
+  },
+  "members": [
+    "rnn",
+    "lstm",
+    "gru",
+    "hmm",
+    "transformer"
+  ],
+  "temperatures": {
+    "rnn": 2.5118864315095824,
+    "lstm": 2.23872113856834,
+    "gru": 5.011872336272725,
+    "hmm": 1.1220184543019642,
+    "transformer": 2.5118864315095824
+  },
+  "class_names": [
+    "anger",
+    "happiness",
+    "sadness",
+    "fear",
+    "disgust",
+    "neutral",
+    "surprise"
+  ],
+  "recall": {
+    "anger": 0.9655172413793104,
+    "happiness": 0.20454545454545456,
+    "sadness": 0.0,
+    "fear": 0.0,
+    "disgust": 0.0,
+    "neutral": 0.0,
+    "surprise": 0.0
+  },
+  "confusion_matrix": [
+    [
+      56,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      32,
+      9,
+      0,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      41,
+      9,
+      0,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      10,
+      25,
+      0,
+      3,
+      0,
+      0,
+      25
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "test_clips": 218,
+  "test_speakers": 10
+}

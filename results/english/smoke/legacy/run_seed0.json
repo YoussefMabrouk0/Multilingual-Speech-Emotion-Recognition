@@ -1,0 +1,75 @@
+{
+  "seed": 0,
+  "classes": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "smoke_mode": true,
+  "train_speakers": [
+    "ravdess_01",
+    "ravdess_02",
+    "ravdess_03",
+    "ravdess_04",
+    "ravdess_05",
+    "ravdess_06",
+    "ravdess_07",
+    "ravdess_09",
+    "ravdess_11",
+    "ravdess_12",
+    "ravdess_13",
+    "ravdess_14",
+    "ravdess_15",
+    "ravdess_21",
+    "ravdess_22",
+    "ravdess_23"
+  ],
+  "validation_speakers": [
+    "ravdess_08",
+    "ravdess_10",
+    "ravdess_18",
+    "ravdess_24"
+  ],
+  "test_speakers": [
+    "ravdess_16",
+    "ravdess_17",
+    "ravdess_19",
+    "ravdess_20"
+  ],
+  "metrics": [
+    {
+      "model": "RNN",
+      "validation_macro_f1": 0.08403455027495947,
+      "test_macro_f1": 0.11008608601480986,
+      "test_accuracy": 0.18333333333333332
+    },
+    {
+      "model": "LSTM",
+      "validation_macro_f1": 0.1200840101091832,
+      "test_macro_f1": 0.1345480996544826,
+      "test_accuracy": 0.22916666666666666
+    },
+    {
+      "model": "GRU",
+      "validation_macro_f1": 0.16887709991158267,
+      "test_macro_f1": 0.14139829738504947,
+      "test_accuracy": 0.23333333333333334
+    },
+    {
+      "model": "Transformer",
+      "validation_macro_f1": 0.2719872375942461,
+      "test_macro_f1": 0.2666034724036927,
+      "test_accuracy": 0.35
+    },
+    {
+      "model": "HMM",
+      "validation_macro_f1": 0.23020859298027288,
+      "test_macro_f1": 0.22025899756901277,
+      "test_accuracy": 0.225
+    }
+  ]
+}

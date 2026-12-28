@@ -1,0 +1,8 @@
+actual,anger,disgust,fear,happiness,neutral,sadness,surprise
+anger,21,0,0,6,2,1,2
+disgust,4,24,1,1,0,0,2
+fear,0,0,25,2,0,5,0
+happiness,3,0,4,19,0,6,0
+neutral,0,0,0,0,43,5,0
+sadness,0,0,6,3,3,20,0
+surprise,1,2,13,4,0,3,9
