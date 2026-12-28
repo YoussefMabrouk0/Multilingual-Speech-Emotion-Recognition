@@ -1,0 +1,7 @@
+experiment,training_data,test_data,model,seed,output_classes,test_n,correct,test_accuracy
+1,moroccan,moroccan,rnn,0,4,218,126,0.5779816513761468
+1,moroccan,moroccan,lstm,0,4,218,178,0.8165137614678899
+1,moroccan,moroccan,gru,0,4,218,176,0.8073394495412844
+1,moroccan,moroccan,hmm,0,4,218,141,0.6467889908256881
+1,moroccan,moroccan,transformer,0,4,218,180,0.8256880733944955
+1,moroccan,moroccan,ensemble,0,4,218,180,0.8256880733944955
