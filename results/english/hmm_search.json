@@ -1,0 +1,166 @@
+[
+  {
+    "states": 2,
+    "val_macro_f1": 0.6264545026259883,
+    "fit": [
+      {
+        "emotion": "anger",
+        "iterations": 32,
+        "last_gain": 0.005607549159321934
+      },
+      {
+        "emotion": "disgust",
+        "iterations": 47,
+        "last_gain": 0.008288839482702315
+      },
+      {
+        "emotion": "fear",
+        "iterations": 36,
+        "last_gain": 0.006590810546185821
+      },
+      {
+        "emotion": "happiness",
+        "iterations": 23,
+        "last_gain": 0.008542317198589444
+      },
+      {
+        "emotion": "neutral",
+        "iterations": 53,
+        "last_gain": 0.003720507607795298
+      },
+      {
+        "emotion": "sadness",
+        "iterations": 64,
+        "last_gain": 0.004939626436680555
+      },
+      {
+        "emotion": "surprise",
+        "iterations": 48,
+        "last_gain": 0.005868859763722867
+      }
+    ]
+  },
+  {
+    "states": 3,
+    "val_macro_f1": 0.6937712121808028,
+    "fit": [
+      {
+        "emotion": "anger",
+        "iterations": 138,
+        "last_gain": 0.008624330337624997
+      },
+      {
+        "emotion": "disgust",
+        "iterations": 40,
+        "last_gain": 0.008666062320116907
+      },
+      {
+        "emotion": "fear",
+        "iterations": 24,
+        "last_gain": 0.008434841991402209
+      },
+      {
+        "emotion": "happiness",
+        "iterations": 47,
+        "last_gain": 0.008942639688029885
+      },
+      {
+        "emotion": "neutral",
+        "iterations": 99,
+        "last_gain": 0.008795926813036203
+      },
+      {
+        "emotion": "sadness",
+        "iterations": 40,
+        "last_gain": 0.009318712574895471
+      },
+      {
+        "emotion": "surprise",
+        "iterations": 56,
+        "last_gain": 0.009509819850791246
+      }
+    ]
+  },
+  {
+    "states": 4,
+    "val_macro_f1": 0.674509476989863,
+    "fit": [
+      {
+        "emotion": "anger",
+        "iterations": 41,
+        "last_gain": 0.008361910295207053
+      },
+      {
+        "emotion": "disgust",
+        "iterations": 28,
+        "last_gain": 0.009685592434834689
+      },
+      {
+        "emotion": "fear",
+        "iterations": 84,
+        "last_gain": 0.005167686787899584
+      },
+      {
+        "emotion": "happiness",
+        "iterations": 18,
+        "last_gain": 0.00958275148877874
+      },
+      {
+        "emotion": "neutral",
+        "iterations": 27,
+        "last_gain": 0.00677119375905022
+      },
+      {
+        "emotion": "sadness",
+        "iterations": 48,
+        "last_gain": 0.007312037923838943
+      },
+      {
+        "emotion": "surprise",
+        "iterations": 43,
+        "last_gain": 0.007211163960164413
+      }
+    ]
+  },
+  {
+    "states": 5,
+    "val_macro_f1": 0.6874361845929718,
+    "fit": [
+      {
+        "emotion": "anger",
+        "iterations": 77,
+        "last_gain": 0.0041716035339049995
+      },
+      {
+        "emotion": "disgust",
+        "iterations": 61,
+        "last_gain": 0.008985732856672257
+      },
+      {
+        "emotion": "fear",
+        "iterations": 105,
+        "last_gain": 0.009199395717587322
+      },
+      {
+        "emotion": "happiness",
+        "iterations": 19,
+        "last_gain": 0.0045043505961075425
+      },
+      {
+        "emotion": "neutral",
+        "iterations": 58,
+        "last_gain": 0.008123358711600304
+      },
+      {
+        "emotion": "sadness",
+        "iterations": 60,
+        "last_gain": 0.007446991512551904
+      },
+      {
+        "emotion": "surprise",
+        "iterations": 123,
+        "last_gain": 0.006821786664659157
+      }
+    ]
+  }
+]
