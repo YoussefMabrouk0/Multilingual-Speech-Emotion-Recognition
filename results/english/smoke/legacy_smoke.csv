@@ -1,0 +1,6 @@
+model,validation_macro_f1,test_macro_f1,test_accuracy,mode,labels
+Transformer,0.2719872375942461,0.2666034724036927,0.35,legacy_smoke,seven classes with 01 and 02 mapped to neutral
+HMM,0.2302085929802728,0.2202589975690127,0.225,legacy_smoke,seven classes with 01 and 02 mapped to neutral
+GRU,0.1688770999115826,0.1413982973850494,0.2333333333333333,legacy_smoke,seven classes with 01 and 02 mapped to neutral
+LSTM,0.1200840101091832,0.1345480996544826,0.2291666666666666,legacy_smoke,seven classes with 01 and 02 mapped to neutral
+RNN,0.0840345502749594,0.1100860860148098,0.1833333333333333,legacy_smoke,seven classes with 01 and 02 mapped to neutral

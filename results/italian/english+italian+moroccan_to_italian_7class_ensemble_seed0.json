@@ -1,0 +1,115 @@
+{
+  "model": "ensemble",
+  "training_data": "english+italian+moroccan",
+  "test_data": "italian",
+  "language": "italian",
+  "classes": 7,
+  "seed": 0,
+  "accuracy": 0.4552,
+  "macro_f1": 0.4549,
+  "inference_ms": 87.73,
+  "method": "averaged confidence",
+  "validation_macro_f1": {
+    "average": 0.5853116459573585,
+    "vote": 0.5671362577988847
+  },
+  "members": [
+    "rnn",
+    "lstm",
+    "gru",
+    "hmm",
+    "transformer"
+  ],
+  "temperatures": {
+    "rnn": 1.7782794100389228,
+    "lstm": 3.981071705534973,
+    "gru": 2.5118864315095824,
+    "hmm": 1.1220184543019642,
+    "transformer": 2.5118864315095824
+  },
+  "class_names": [
+    "anger",
+    "happiness",
+    "sadness",
+    "fear",
+    "disgust",
+    "neutral",
+    "surprise"
+  ],
+  "recall": {
+    "anger": 0.5079365079365079,
+    "happiness": 0.55,
+    "sadness": 0.3888888888888889,
+    "fear": 0.3891625615763547,
+    "disgust": 0.4675925925925926,
+    "neutral": 0.43783783783783786,
+    "surprise": 0.4494949494949495
+  },
+  "confusion_matrix": [
+    [
+      96,
+      26,
+      8,
+      4,
+      7,
+      14,
+      34
+    ],
+    [
+      29,
+      99,
+      4,
+      12,
+      8,
+      8,
+      20
+    ],
+    [
+      12,
+      16,
+      70,
+      28,
+      19,
+      30,
+      5
+    ],
+    [
+      26,
+      32,
+      35,
+      79,
+      10,
+      7,
+      14
+    ],
+    [
+      30,
+      15,
+      27,
+      11,
+      101,
+      30,
+      2
+    ],
+    [
+      31,
+      12,
+      28,
+      5,
+      19,
+      81,
+      9
+    ],
+    [
+      34,
+      29,
+      11,
+      9,
+      7,
+      19,
+      89
+    ]
+  ],
+  "test_clips": 1351,
+  "test_speakers": 65
+}
